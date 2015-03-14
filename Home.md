@@ -1,0 +1,1 @@
+Google map api ile harita üzerinde daha önceden seçmiş olduğumuz noktaları işaretleyip gösterme işlemine göz atacağız. Örnek vermem gerekirse emlak sitelerinde uygulanan özel ilanların harita üzerinde gösterilmesi olabilir.
